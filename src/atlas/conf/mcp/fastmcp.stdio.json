@@ -1,0 +1,15 @@
+{
+    "$schema": "https://gofastmcp.com/public/schemas/fastmcp.json/v1.json",
+    "source": {
+        "path": "src/atlas/mcp/server.py",
+        "entrypoint": "server"
+    },
+    "environment": {
+        "type": "uv",
+        "project": "."
+    },
+    "deployment": {
+        "transport": "stdio",
+        "log_level": "INFO"
+    }
+}

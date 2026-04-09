@@ -1,0 +1,13 @@
+# Python-generated files
+__pycache__/
+*.pyc
+.mypy_cache
+
+# Virtual environments
+.venv/
+
+# IDE
+.vscode/
+
+# OTel Data
+data/
